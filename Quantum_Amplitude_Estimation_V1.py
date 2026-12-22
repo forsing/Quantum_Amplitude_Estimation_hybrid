@@ -58,9 +58,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -1214,17 +1214,17 @@ Inverse QFT | Overlap Distribution | Exact MAP
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.54829586
 TEST       | NLL 16.54714015
-NEXT       | 03 04 05 08 12 14 23
+NEXT       | 03 x 05 y 12 z 23
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.55348830
 TEST       | NLL 16.55111643
-NEXT       | 08 14 22 23 24 30 39
+NEXT       | 08 x 22 y 24 z 39
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.55215488
 TEST       | NLL 16.56347236
-NEXT       | 02 04 11 23 26 34 37
+NEXT       | 02 x 11 y 26 z 37
 
 ==================================================================
 """
